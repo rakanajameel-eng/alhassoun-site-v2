@@ -104,7 +104,7 @@ dt{font:700 1.15rem/1.6 var(--disp);color:var(--blue)}dd{margin:0;max-width:36re
 .contact{background:var(--ink);color:#fff;padding-block:clamp(80px,9vw,130px)}
 .contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,7vw,110px)}
 .contact p{margin-top:12px;color:#cfdbe8;max-width:30rem}
-.ways{margin-top:40px}.ways li{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:60px;border-top:1px solid #38507c}
+.wa{margin-top:28px}.ways{margin-top:36px}.ways li{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:60px;border-top:1px solid #38507c}
 .ways span{color:#b9c9dc}.ways a,.ways b{font:500 1.15rem var(--body);text-underline-offset:6px}
 form{display:grid;gap:20px;align-content:start}label{display:grid;gap:8px;font-weight:500}
 select,textarea{width:100%;font:400 1.05rem/1.6 var(--body);color:var(--ink);background:#fff;border:0;border-radius:6px;padding:12px 14px;min-height:52px}textarea{resize:vertical}
